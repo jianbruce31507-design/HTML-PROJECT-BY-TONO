@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name — web developer / designer / etc." />
+  
+</head>
+<body>
+  <main>
+    <h1>JIAN BRUCE D· TONO</h1>
+    <p>Made to fufill project.</p>
+    <section>
+      <h2>About Me</h2>
+      <p>Im <strong>JIAN BRUCE D· TONO</strong>. I made this for project.</p>
+    </section>
+
+    <section>
+      <h2>Where I Live</h2>
+      <p>I live in <strong>ESPERANZA SULTAN KUDARAT</strong>. PUROK BAGONG SIKAT.</p>
+    </section>
+
+    <section>
+      <h2>My Hobbies</h2>
+      <ul>
+        <li>Hobby  — BIKING,COOKING,WATCHING DOCUMENTARIES</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© <span id="year">2025</span> JIAN BRUCE D· TONO</p>
+    </footer>
+  </main>
+</body>
+</html>
